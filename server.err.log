@@ -1,0 +1,7 @@
+使用“0”个参数调用“Start”时发生异常:“拒绝访问。”
+所在位置 C:\Users\罗\Desktop\新建文件夹\serve.ps1:4 字符: 1
++ $listener.Start()
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : HttpListenerException
+ 
